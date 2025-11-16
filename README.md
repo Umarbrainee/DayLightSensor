@@ -1,7 +1,7 @@
 # Arduino Daylight Sensor
 
 **Tinkercad Project Link:**  
-[https://www.tinkercad.com/things/7JrdDoa5Y6K-daylightsensor?sharecode=M62qK2BSRVEJyXAzkUVcZsQD8dMQIKC4wgP3Q3RefVU](https://www.tinkercad.com/things/7JrdDoa5Y6K-daylightsensor?sharecode=M62qK2BSRVEJyXAzkUVcZsQD8dMQIKC4wgP3Q3RefVUr)
+[https://www.tinkercad.com/things/7JrdDoa5Y6K-daylightsensor?sharecode=M62qK2BSRVEJyXAzkUVcZsQD8dMQIKC4wgP3Q3RefVU](https://www.tinkercad.com/things/7JrdDoa5Y6K-daylightsensor?sharecode=M62qK2BSRVEJyXAzkUVcZsQD8dMQIKC4wgP3Q3RefVU)
 
 This project demonstrates a simple **daylight detection system** using a
 photoresistor (LDR) and Arduino.\
